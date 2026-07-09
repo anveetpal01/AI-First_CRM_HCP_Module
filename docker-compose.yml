@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: hcp_crm_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: crm_user
+      POSTGRES_PASSWORD: crm_pass
+      POSTGRES_DB: hcp_crm
+    ports:
+      - "5432:5432"
+    volumes:
+      - hcp_crm_data:/var/lib/postgresql/data
+
+volumes:
+  hcp_crm_data:

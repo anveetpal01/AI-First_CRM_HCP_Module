@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Misc
+.DS_Store
+*.log
+
+# Personal files — repo mein sirf code + README jana chahiye
+GUIDE.md
+assignment.pdf
+video.txt
